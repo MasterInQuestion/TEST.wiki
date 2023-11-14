@@ -1,1 +1,1 @@
-Welcome to the TEST wiki!
+    "Home" page would be automatically created regardless.
